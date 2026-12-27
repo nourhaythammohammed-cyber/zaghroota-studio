@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog | Zaghroota Studio Custom Hand Fans & Invitations</title>
+  <meta name="description" content="Browse Zaghroota Studio's collection of wedding hand fans, engagement keepsakes, graduation fans, and custom event invitations." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">Zaghroota <span>STUDIO</span></a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="products.html" class="active">Catalog</a></li>
+          <li><a href="gallery.html" class="">Event Gallery</a></li>
+          <li><a href="about.html" class="">About & FAQ</a></li>
+          <li><a href="order.html" class="">Custom Order</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="order.html" class="icon-btn" aria-label="View Saved Order">
+          Order List <span class="cart-badge">0</span>
+        </a>
+        <button type="button" class="icon-btn" id="theme-toggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">2026 Collection</span>
+          <h1>Hand Fans &amp; Invitation Catalog</h1>
+          <p>Filter by celebration category or search by style to build your custom order list.</p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-buttons" role="group" aria-label="Filter designs by occasion">
+            <button type="button" class="filter-btn active" data-filter="all">All Designs</button>
+            <button type="button" class="filter-btn" data-filter="wedding">Weddings</button>
+            <button type="button" class="filter-btn" data-filter="engagement">Engagements</button>
+            <button type="button" class="filter-btn" data-filter="graduation">Graduation</button>
+            <button type="button" class="filter-btn" data-filter="invitations">Invitations</button>
+          </div>
+          <input type="search" id="catalog-search" class="search-input" placeholder="Search designs (e.g. gold, ribbon)..." aria-label="Search catalog" />
+        </div>
+
+        <div class="grid-3">
+          <article class="card product-card" data-category="wedding">
+            <img src="images/wedding-fan.jpg" alt="Royal Katb Ketab Wedding Hand Fan" />
+            <div>
+              <h3>Royal Katb Ketab Fan</h3>
+              <p>Double-sided 350gsm arch fan with Arabic calligraphy names, date, and satin bow.</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="price-tag">450 EGP / 25 pcs</span>
+              <button type="button" class="btn btn-primary add-to-cart" data-name="Royal Katb Ketab Fan" data-price="450">Add to Order</button>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="engagement">
+            <img src="images/engagement-fan.jpg" alt="Golden Monogram Engagement Hand Fan" />
+            <div>
+              <h3>Golden Monogram Engagement Fan</h3>
+              <p>Warm cream finish with gold geometric border and custom couple initials.</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="price-tag">430 EGP / 25 pcs</span>
+              <button type="button" class="btn btn-primary add-to-cart" data-name="Golden Monogram Engagement Fan" data-price="430">Add to Order</button>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="graduation">
+            <img src="images/graduation-fan.jpg" alt="Graduation Class of 2026 Hand Fan" />
+            <div>
+              <h3>Graduation Keepsake Fan</h3>
+              <p>Custom graduate portrait illustration or typography with faculty colors.</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="price-tag">400 EGP / 25 pcs</span>
+              <button type="button" class="btn btn-primary add-to-cart" data-name="Graduation Keepsake Fan" data-price="400">Add to Order</button>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="wedding">
+            <img src="images/birthday-fan.jpg" alt="Henna Night Floral Hand Fan" />
+            <div>
+              <h3>Henna &amp; Bridal Shower Fan</h3>
+              <p>Playful floral pattern with custom hashtag and bride's name on wooden handle.</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="price-tag">420 EGP / 25 pcs</span>
+              <button type="button" class="btn btn-primary add-to-cart" data-name="Henna & Bridal Shower Fan" data-price="420">Add to Order</button>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="invitations">
+            <img src="images/invitation-suite.jpg" alt="Luxury Botanical Invitation Card" />
+            <div>
+              <h3>Gold-Accented Invitation Suite</h3>
+              <p>Includes main invitation card, RSVP insert, and custom-lined envelope.</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="price-tag">550 EGP / 25 pcs</span>
+              <button type="button" class="btn btn-primary add-to-cart" data-name="Gold-Accented Invitation Suite" data-price="550">Add to Order</button>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="engagement">
+            <img src="images/hero-fans.jpg" alt="Bespoke Ribbon and Calligraphy Fan Pack" />
+            <div>
+              <h3>Minimalist Calligraphy Fan</h3>
+              <p>Clean off-white layout with modern Arabic script and velvet ribbon accent.</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="price-tag">440 EGP / 25 pcs</span>
+              <button type="button" class="btn btn-primary add-to-cart" data-name="Minimalist Calligraphy Fan" data-price="440">Add to Order</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">Zaghroota <span>STUDIO</span></a>
+          <p style="margin-top:0.65rem; color:var(--text-muted);">
+            Handcrafted custom event hand fans and bespoke paper invitations designed in Alexandria, Egypt for weddings, engagements, graduations, and joyful milestones.
+          </p>
+        </div>
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Catalog</a></li>
+            <li><a href="gallery.html">Event Gallery</a></li>
+            <li><a href="about.html">About & FAQ</a></li>
+            <li><a href="order.html">Custom Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio Contact</h4>
+          <ul class="footer-links" style="color:var(--text-muted);">
+            <li>Alexandria, Egypt</li>
+            <li>Instagram: @Zaghroota.nour</li>
+            <li>Email: hello@zaghroota-studio.com</li>
+            <li>Turnaround: 4–7 Business Days</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Zaghroota Studio by Nour Haitham. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
